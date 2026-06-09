@@ -16,6 +16,7 @@ builder.Services.AddRazorPages(options =>
 });
 
 builder.Services.AddScoped<ICmsUserStore, CmsUserStore>();
+builder.Services.AddHttpContextAccessor();
 
 builder.Services
     .AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
@@ -33,10 +34,7 @@ builder.Services.AddAuthorization(options =>
     options.AddPolicy("CmsAdminOnly", policy => policy.RequireRole("CmsAdmin"));
 });
 
-builder.Services.AddHttpClient("WebshopApi", client =>
-{
-    client.BaseAddress = new Uri(builder.Configuration["ApiBaseUrl"] ?? "https://localhost:7001/api/");
-});
+builder.Services.AddHttpClient("WebshopApi");
 
 var app = builder.Build();
 

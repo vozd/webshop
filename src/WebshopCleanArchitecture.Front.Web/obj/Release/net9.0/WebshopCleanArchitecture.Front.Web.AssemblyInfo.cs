@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebshopCleanArchitecture.Front.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0712844e933764fc4c87614b8e25d5c4249db28a")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebshopCleanArchitecture.Front.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebshopCleanArchitecture.Front.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

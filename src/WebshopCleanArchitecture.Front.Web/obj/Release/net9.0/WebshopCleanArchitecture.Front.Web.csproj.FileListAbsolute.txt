@@ -96,3 +96,4 @@ E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopClean
 E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Front.Web\obj\Release\net9.0\WebshopCleanArchitecture.Front.Web.pdb
 E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Front.Web\obj\Release\net9.0\WebshopCleanArchitecture.Front.Web.genruntimeconfig.cache
 E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Front.Web\obj\Release\net9.0\ref\WebshopCleanArchitecture.Front.Web.dll
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Front.Web\obj\Release\net9.0\WebshopCleanArchitecture.Front.Web.sourcelink.json
