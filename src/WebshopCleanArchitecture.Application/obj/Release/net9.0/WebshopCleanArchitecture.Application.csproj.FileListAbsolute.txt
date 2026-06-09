@@ -1,0 +1,15 @@
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\bin\Release\net9.0\WebshopCleanArchitecture.Application.deps.json
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\bin\Release\net9.0\WebshopCleanArchitecture.Application.dll
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\bin\Release\net9.0\WebshopCleanArchitecture.Application.pdb
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\bin\Release\net9.0\WebshopCleanArchitecture.Domain.dll
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\bin\Release\net9.0\WebshopCleanArchitecture.Domain.pdb
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopCleanArchitecture.Application.csproj.AssemblyReference.cache
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopCleanArchitecture.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopCleanArchitecture.Application.AssemblyInfoInputs.cache
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopCleanArchitecture.Application.AssemblyInfo.cs
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopCleanArchitecture.Application.csproj.CoreCompileInputs.cache
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopC.5439C43A.Up2Date
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopCleanArchitecture.Application.dll
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\refint\WebshopCleanArchitecture.Application.dll
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\WebshopCleanArchitecture.Application.pdb
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\src\WebshopCleanArchitecture.Application\obj\Release\net9.0\ref\WebshopCleanArchitecture.Application.dll

@@ -1,0 +1,8 @@
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\WebshopCleanArchitecture.CMS.Web.exe
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\web.config
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\appsettings.Development.json
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\appsettings.json
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\WebshopCleanArchitecture.CMS.Web.dll
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\WebshopCleanArchitecture.CMS.Web.deps.json
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\WebshopCleanArchitecture.CMS.Web.runtimeconfig.json
+E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\cms\WebshopCleanArchitecture.CMS.Web.pdb

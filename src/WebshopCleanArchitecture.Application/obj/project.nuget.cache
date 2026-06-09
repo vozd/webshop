@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "RuAlkyWT/Mk=",
+  "success": true,
+  "projectFilePath": "E:\\Posao\\DRAGAN\\PROJEKTI\\Blazor apps\\AI\\WebshopCleanArhitecture\\src\\WebshopCleanArchitecture.Application\\WebshopCleanArchitecture.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vozd7\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.6\\microsoft.extensions.dependencyinjection.abstractions.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
