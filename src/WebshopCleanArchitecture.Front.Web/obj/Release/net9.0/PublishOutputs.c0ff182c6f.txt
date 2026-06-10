@@ -1,8 +1,0 @@
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\WebshopCleanArchitecture.Front.Web.exe
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\web.config
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\appsettings.Development.json
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\appsettings.json
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\WebshopCleanArchitecture.Front.Web.dll
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\WebshopCleanArchitecture.Front.Web.deps.json
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\WebshopCleanArchitecture.Front.Web.runtimeconfig.json
-E:\Posao\DRAGAN\PROJEKTI\Blazor apps\AI\WebshopCleanArhitecture\publish\front\WebshopCleanArchitecture.Front.Web.pdb
